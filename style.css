@@ -155,3 +155,16 @@ footer a { color: #fff; }
 /* split-image comparison (one NASA image with two panels) */
 .compare.split { max-width: 520px; aspect-ratio: 356 / 480; background: #0b1a12; }
 .compare.split .layer { position: absolute; inset: 0; background-repeat: no-repeat; background-size: 202.2% 100%; }
+
+/* icons */
+.sicon, .cicon, .hicon { display: inline-flex; color: var(--leaf); }
+.sicon svg { width: 30px; height: 30px; margin-bottom: .3rem; }
+.cicon { width: 44px; height: 44px; border-radius: 50%; background: #eef6f1; align-items: center; justify-content: center; margin-bottom: .5rem; }
+.cicon svg { width: 24px; height: 24px; }
+.hicon svg { width: 28px; height: 28px; vertical-align: -4px; }
+/* photo rows */
+.photo-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+.photo-row figure { margin: .6rem 0; }
+.photo-row img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+figure.half { max-width: 560px; }
+#hero-photo img { width: 100%; max-height: 420px; object-fit: cover; }
