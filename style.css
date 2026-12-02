@@ -151,3 +151,7 @@ footer { background: var(--forest-dark); color: #e8f2ec; font-family: Arial, san
 footer a { color: #fff; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } a.card-link { transition: none; } }
+
+/* split-image comparison (one NASA image with two panels) */
+.compare.split { max-width: 520px; aspect-ratio: 356 / 480; background: #0b1a12; }
+.compare.split .layer { position: absolute; inset: 0; background-repeat: no-repeat; background-size: 202.2% 100%; }

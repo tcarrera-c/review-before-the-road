@@ -34,7 +34,7 @@
 // Before / after comparison sliders
 (function () {
   document.querySelectorAll('.compare').forEach(function (box) {
-    var top = box.querySelector('img.top');
+    var top = box.querySelector('.top');
     var handle = box.querySelector('.handle');
     var range = document.getElementById(box.getAttribute('data-range'));
     var imgs = box.querySelectorAll('img');
