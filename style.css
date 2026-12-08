@@ -108,7 +108,7 @@ figure img { max-width: 100%; height: auto; display: block; border-radius: 8px; 
 .chart { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; margin: 1.4rem 0; font-family: Arial, sans-serif; }
 .chart .title { font-weight: bold; margin-bottom: .4rem; }
 .bar-row { display: grid; grid-template-columns: 8.5rem 1fr; gap: .6rem; align-items: center; margin: .5rem 0; font-size: .92rem; }
-.bar { height: 1.9rem; background: var(--leaf); border-radius: 4px; color: #fff; font-weight: bold; display: flex; align-items: center; padding: 0 .55rem; white-space: nowrap; }
+.bar { height: 1.9rem; background: #2f7048; border-radius: 4px; color: #fff; font-weight: bold; display: flex; align-items: center; padding: 0 .55rem; white-space: nowrap; }
 .bar.alt { background: var(--clay); }
 .chart .note { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
 @media (max-width: 600px) { .bar-row { grid-template-columns: 1fr; } }
@@ -173,3 +173,7 @@ figure.half { max-width: 560px; }
 .date-tag.left{left:10px}.date-tag.right{right:10px}
 
 table.plan{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}table.plan caption{text-align:left;font-weight:700;margin-bottom:.4rem}table.plan th,table.plan td{border:1px solid #cfd8d2;padding:.55rem .7rem;text-align:left;vertical-align:top}table.plan thead th{background:#e8f0ea}
+
+/* make the key page easy to find (peer feedback) */
+header.site nav a[href="recommendations.html"]{font-weight:700;background:rgba(255,255,255,.16);border-radius:999px;padding:.2rem .7rem;border-bottom-color:transparent}
+header.site nav a[href="recommendations.html"]:hover{background:rgba(255,255,255,.28)}
