@@ -182,3 +182,6 @@ header.site nav a[href="recommendations.html"]:hover{background:rgba(255,255,255
 .stats.six{grid-template-columns:repeat(3,1fr)}
 @media(max-width:700px){.stats.six{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.stats.six{grid-template-columns:1fr}}
+header.site .bar{background:transparent}
+header.site nav ul{gap:.2rem .7rem;font-size:.85rem}
+header.site nav a[href="recommendations.html"]{padding:.2rem .55rem}
