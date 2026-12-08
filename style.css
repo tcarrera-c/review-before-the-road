@@ -177,3 +177,5 @@ table.plan{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}ta
 /* make the key page easy to find (peer feedback) */
 header.site nav a[href="recommendations.html"]{font-weight:700;background:rgba(255,255,255,.16);border-radius:999px;padding:.2rem .7rem;border-bottom-color:transparent}
 header.site nav a[href="recommendations.html"]:hover{background:rgba(255,255,255,.28)}
+
+.page-head p + p{margin-top:.7rem}
