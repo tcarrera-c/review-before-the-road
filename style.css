@@ -179,3 +179,6 @@ header.site nav a[href="recommendations.html"]{font-weight:700;background:rgba(2
 header.site nav a[href="recommendations.html"]:hover{background:rgba(255,255,255,.28)}
 
 .page-head p + p{margin-top:.7rem}
+.stats.six{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.stats.six{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.stats.six{grid-template-columns:1fr}}
